@@ -1,0 +1,41 @@
+.site-menu-modal{position:fixed;inset:auto 0 0;width:100%;height:min(700px,100dvh);max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:12px 12px 0 0;background:#fff;color:#041839;box-shadow:0 -8px 30px #04183920;overflow:hidden;transform:translateY(100%);transition:transform .32s ease-out;font-family:Golos,sans-serif}
+.site-menu-modal{width:min(100%,430px);max-width:430px;margin:0 auto}
+.site-menu-modal:not([open]){display:none}
+.site-menu-modal.is-open{transform:translateY(0)}
+.site-menu-modal::backdrop{background:#04183966}
+body:has(.site-menu-modal[open]){overflow:hidden}
+.site-menu-modal *{box-sizing:border-box}
+.menu-header{height:71px;min-height:71px;padding:16px;display:flex;align-items:flex-start;justify-content:space-between;gap:8px;background:#fff}
+.menu-logo{width:191px;height:39px;flex:none;overflow:hidden;display:flex;align-items:center}
+.menu-logo img{display:block;max-width:none;transform:scale(.82);transform-origin:left center}
+.menu-close{width:32px;height:32px;flex:none;border:0;border-radius:6px;background:#f2f3f5;display:grid;place-items:center;padding:6px}
+.menu-close img{display:block;width:20px;height:20px}
+.menu-close:hover,.menu-socials button:hover{background:#e1e3e7}
+.menu-close:active,.menu-socials button:active{background:#d5dae3}
+.menu-scroll{height:calc(100% - 71px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:16px}
+.menu-search{height:48px;margin:0 16px;display:flex;align-items:center;gap:4px;padding:5px 10px 5px 12px;border:1px solid transparent;border-radius:8px;background:#f2f3f5}
+.menu-search:focus-within{border-color:#1d4cc4;background:#fff}
+.menu-search img{width:24px;height:24px;flex:none}
+.menu-search input{width:100%;min-width:0;height:36px;border:0;outline:0;background:transparent;color:#041839;font:400 15px/22px Golos,sans-serif}
+.menu-search input::placeholder{color:#364661}
+.menu-group h2{margin:0;padding:40px 16px 24px;font:700 20px/25px Leksa,sans-serif;color:#041839}
+.menu-items{display:flex;flex-direction:column;gap:12px;padding:0 16px}
+.menu-cell{width:100%;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border:0;border-radius:8px;background:#f2f3f5;color:#041839;text-align:left;text-decoration:none;font:400 15px/22px Golos,sans-serif;cursor:pointer}
+.menu-cell:hover{background:#e1e3e7}
+.menu-cell:active{background:#d5dae3}
+.menu-cell[hidden],.menu-group[hidden],.menu-empty[hidden],.menu-divider[hidden],.menu-bottom[hidden]{display:none}
+.menu-chevron{width:20px;height:20px;flex:none}
+.menu-language{margin-left:auto;display:flex;align-items:center;gap:2px;padding:2px 8px;border-radius:16px;background:#fff;color:#041839;font:500 13px/18px Golos,sans-serif;white-space:nowrap}
+.menu-language img{width:20px;height:20px}
+.menu-divider{height:1px;margin:40px 16px;background:#e1e3e7}
+.menu-bottom{padding:0 16px}
+.menu-app-banner{height:160px;position:relative;overflow:hidden;padding:16px;background:#10349e;color:#fff}
+.menu-app-banner strong{position:relative;z-index:1;display:block;width:126px;font:700 16px/20px Leksa,sans-serif}
+.menu-app-banner>img{position:absolute;right:-1px;bottom:0;width:164px;height:160px;object-fit:cover;object-position:right bottom}
+.menu-app-banner button{position:absolute;z-index:1;left:16px;bottom:16px;height:32px;padding:6px 12px;border:0;border-radius:6px;background:#fff;color:#041839;font:500 13px/18px Golos,sans-serif}
+.menu-app-banner button:hover{background:#e1e3e7}
+.menu-socials{display:flex;gap:8px;margin-top:16px}
+.menu-socials button{height:48px;min-width:0;flex:1;display:grid;place-items:center;padding:12px;border:0;border-radius:8px;background:#f2f3f5}
+.menu-socials img{width:24px;height:24px}
+.menu-empty{margin:40px 16px;color:#364661;text-align:center;font:400 15px/22px Golos,sans-serif}
+@media(prefers-reduced-motion:reduce){.site-menu-modal{transition:none}}

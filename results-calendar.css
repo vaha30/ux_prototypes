@@ -1,0 +1,54 @@
+.results-options button.results-date-trigger{height:32px;padding:6px;gap:4px;border:0;border-radius:6px;background:#f2f3f5;color:#10349e;cursor:pointer}
+.results-options button.results-date-trigger:hover{background:#e1e3e7}
+.results-options button.results-date-trigger:active{background:#d5dae3}
+.results-options button.results-date-trigger:focus:not(:focus-visible){outline:none}
+.results-options button.results-date-trigger:focus-visible{outline:2px solid #1d4cc4;outline-offset:2px}
+.results-calendar-modal{position:fixed;inset:auto 0 0;width:100%;height:min(700px,100dvh);max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:12px 12px 0 0;background:#fff;color:#041839;box-shadow:0 -8px 30px #04183920;overflow:hidden;transform:translateY(100%);transition:transform .32s ease-out}
+.results-calendar-modal:not([open]){display:none}
+.results-calendar-modal.is-open{transform:translateY(0)}
+.results-calendar-modal::backdrop{background:#04183966}
+body:has(.results-calendar-modal[open]){overflow:hidden}
+.results-calendar-modal .calendar-view{height:100%;min-height:0;display:flex;flex-direction:column;background:#fff}
+.results-calendar-modal .calendar-header{height:64px;min-height:64px;display:flex;align-items:flex-start;gap:8px;padding:16px}
+.results-calendar-modal .destination-icon{width:32px;height:32px;flex:none;border:0;border-radius:6px;background:#f2f3f5;display:grid;place-items:center;padding:6px}
+.results-calendar-modal .destination-icon img{width:20px;height:20px}
+.results-calendar-modal .calendar-date-tabs{flex:1;min-width:0;height:32px;display:flex;border-radius:6px;background:#f2f3f5;overflow:hidden}
+.results-calendar-modal .calendar-date-tabs button{flex:1;min-width:0;border:0;background:transparent;color:#364661;text-align:left;padding:0 10px;font-size:15px}
+.results-calendar-modal .calendar-date-tabs button.is-active{border:1px solid #1d4cc4;background:#fff;color:#8c95a4}
+.results-calendar-modal .calendar-date-tabs{overflow:visible;gap:2px;background:transparent}
+.results-calendar-modal .calendar-date-tab{position:relative;flex:1;min-width:0;height:32px;border-radius:6px;background:#f2f3f5}
+.results-calendar-modal .calendar-date-tab>[data-date-kind]{display:block;width:100%;height:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-radius:6px}
+.results-calendar-modal .calendar-date-tab.has-date>[data-date-kind]{padding-right:30px;border:1px solid #e1e3e7;background:#fff;color:#041839}
+.results-calendar-modal .calendar-date-tab.has-date>[data-date-kind].is-active{border-color:#1d4cc4}
+.results-calendar-modal .calendar-tab-clear{position:absolute;top:4px;right:4px;display:grid;place-items:center;width:24px;height:24px;padding:0;border:0;border-radius:4px;background:transparent;color:#10349e;font-size:21px;line-height:1}
+.results-calendar-modal .calendar-tab-clear[hidden]{display:none}
+.results-calendar-modal .calendar-tab-clear:hover{background:#e1e3e7}
+.results-calendar-modal{width:min(100%,430px);max-width:430px;margin:0 auto}
+.results-calendar-modal .calendar-weekdays{height:56px;min-height:56px;padding:16px 16px 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:start;text-align:center;color:#aab0bc;font-size:13px}
+.results-calendar-modal .calendar-months{flex:1;min-height:0;overflow-y:auto;padding:32px 16px 12px}
+.results-calendar-modal .calendar-month{margin-bottom:36px}
+.results-calendar-modal .calendar-month h2{font:700 18px/22px Leksa,sans-serif;margin:0 0 16px}
+.results-calendar-modal .calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:46px}
+.results-calendar-modal .calendar-day{border:0;border-radius:6px;background:#fff;color:#041839;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:2px 0;font:400 15px/20px Golos,sans-serif}
+.results-calendar-modal .calendar-day:hover:not(:disabled){box-shadow:inset 0 0 0 1px #e1e3e7}
+.results-calendar-modal .calendar-day:disabled{color:#aab0bc;cursor:default}
+.results-calendar-modal .calendar-day.weekend:not(:disabled){color:#c91228}
+.results-calendar-modal .calendar-price{font-size:11px;line-height:16px;color:#8c95a4;white-space:nowrap}
+.results-calendar-modal .calendar-price.low{color:#00811a;font-weight:500}
+.results-calendar-modal .calendar-day:disabled .calendar-price{color:#aab0bc}
+.results-calendar-modal .calendar-day.today{background:#f2f3f5}
+.results-calendar-modal .calendar-day.between{background:#f2f7fc;border-radius:0}
+.results-calendar-modal .calendar-day.s-start,.results-calendar-modal .calendar-day.s-end,.results-calendar-modal .calendar-day.s-only{background:#10349e;color:#fff}
+.results-calendar-modal .calendar-day.weekend.s-start,.results-calendar-modal .calendar-day.weekend.s-end,.results-calendar-modal .calendar-day.weekend.s-only{color:#fff}
+.results-calendar-modal .calendar-day.s-start{border-radius:6px 0 0 6px}
+.results-calendar-modal .calendar-day.s-end{border-radius:0 6px 6px 0}
+.results-calendar-modal .calendar-day.s-only{border-radius:6px}
+.results-calendar-modal .calendar-day.s-start .calendar-price,.results-calendar-modal .calendar-day.s-end .calendar-price,.results-calendar-modal .calendar-day.s-only .calendar-price{color:#fff}
+.results-calendar-modal .calendar-footer{flex:none;padding:16px;background:#fff}
+.results-calendar-modal .calendar-passengers{width:76px;height:48px;flex:none;border:0;border-radius:8px;background:#f2f3f5;color:#10349e;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:500}
+.results-calendar-modal .calendar-passengers img{width:24px;height:24px}
+.results-calendar-modal .calendar-footer-actions{display:flex;gap:12px}
+.results-calendar-modal .calendar-selection-summary{margin:0 0 12px;color:#364661;text-align:center;font:400 13px/18px Golos,sans-serif}
+.results-calendar-modal .calendar-find{flex:1;min-width:0;height:48px;border:0;border-radius:8px;background:#10349e;color:#fff;font:500 15px/22px Golos,sans-serif}
+.results-calendar-modal .calendar-find:hover{background:#0d2477}
+@media(prefers-reduced-motion:reduce){.results-calendar-modal{transition:none}}

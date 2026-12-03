@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Результаты поиска — Аэрофлот</title>
+  <link rel="stylesheet" href="flight-results.css">
+  <link rel="stylesheet" href="results-calendar.css">
+  <link rel="stylesheet" href="menu-modal.css">
+  <script src="offer-prices.js" defer></script>
+  <link rel="stylesheet" href="flight-loading.css">
+  <link rel="stylesheet" href="modal-layout.css">
+  <script src="flight-loading.js" defer></script>
+  <script src="flight-results.js" defer></script>
+  <script src="results-calendar.js" defer></script>
+  <script src="menu-modal.js" defer></script>
+  <script src="typography.js" defer></script>
+</head>
+<body>
+  <div class="results-page">
+    <header class="results-header"><a href="special-offers.html" aria-label="На главную"><img src="assets/special-offers/60cca.svg" alt="Аэрофлот" width="232" height="35"></a></header>
+    <main>
+      <section class="results-search" aria-label="Параметры поиска">
+        <a class="results-route" href="special-offers.html"><span id="results-route">Москва — Мале Мальдивы</span><img src="assets/special-offers/3c4c5.svg" alt="Изменить поиск"></a>
+        <div class="results-options"><span class="results-option"><img src="assets/special-offers/bef5d.svg" alt=""><span>1</span></span><button class="results-option results-date-trigger" type="button" aria-label="Изменить даты" aria-haspopup="dialog" aria-controls="results-calendar-modal" aria-expanded="false"><img src="assets/special-offers/62ff4.svg" alt=""><span id="results-dates">21 сен</span></button><button type="button">За мили</button><button type="button">Промокод</button></div>
+      </section>
+      <section class="installment-banner"><span class="installment-banner-icon"><img src="assets/special-offers/e90b3.svg" alt=""></span><span class="installment-banner-copy"><strong>Билеты в рассрочку</strong><small>До 12 месяцев без первого взноса</small></span></section>
+      <section class="results-content">
+        <div class="results-heading"><h1>Выберите перелёт туда</h1><div class="results-heading-route"><span id="results-from">Москва</span><img src="assets/special-offers/d386d.svg" alt="→"><span id="results-to">Мале</span></div></div>
+        <div class="results-dates-strip" id="results-date-strip" aria-label="Даты вылета"></div>
+        <div class="results-filters"><button type="button" aria-label="Фильтры"><img src="assets/special-offers/6f63f.svg" alt=""></button><button type="button" id="sort-price"><img src="assets/special-offers/9038b.svg" alt="">Цена</button><button type="button" id="sort-time"><img src="assets/special-offers/9038b.svg" alt="">Время вылета</button><button type="button" id="direct-only">Прямые</button></div>
+        <div class="flight-list" id="flight-list"></div>
+      </section>
+    </main>
+    <dialog class="fare-modal" id="fare-modal" aria-labelledby="fare-modal-route">
+      <header class="fare-modal-header"><div><h2 id="fare-modal-route"></h2><p id="fare-modal-date"></p></div><button type="button" class="fare-modal-close" aria-label="Закрыть"><img src="assets/special-offers/db2b9.svg" alt=""></button></header>
+      <div class="fare-modal-scroll">
+        <section class="fare-modal-summary" aria-label="Выбранный рейс"><div class="fare-modal-times"><div><strong id="fare-modal-start"></strong><small id="fare-modal-origin"></small></div><div class="fare-modal-duration" id="fare-modal-duration"></div><div><strong id="fare-modal-end"></strong><small id="fare-modal-destination"></small></div></div><div class="fare-modal-airline"><img src="assets/special-offers/e746e.svg" alt="Аэрофлот"><span id="fare-modal-number"></span><button type="button" id="fare-modal-flight-info">О рейсе</button></div><p class="fare-modal-flight-details" id="fare-modal-flight-details" hidden></p></section>
+        <div class="fare-modal-fares" id="fare-modal-fares"></div>
+        <div class="fare-modal-tariffs" id="fare-modal-tariffs"></div>
+        <div class="fare-modal-upgrades"><article class="fare-modal-upgrade"><img src="assets/special-offers/2fc0a-optimized.jpg" alt=""><div><h3>Бизнес</h3><ul><li>Зал ожидания повышенной комфортности</li><li>Приоритетная посадка</li></ul><button type="button" data-upgrade="business"></button></div></article></div>
+        <p class="fare-modal-rules">Полные правила применения тарифа <span>· В стоимость включены таксы и сборы аэропортов</span></p>
+      </div>
+    </dialog>
+    <dialog class="results-calendar-modal" id="results-calendar-modal" aria-label="Выбор дат">
+      <div class="calendar-view">
+        <header class="calendar-header"><button class="destination-icon calendar-back" type="button" aria-label="Назад"><img src="assets/special-offers/e719a.svg" alt=""></button><div class="calendar-date-tabs"><div class="calendar-date-tab"><button class="is-active" type="button" data-date-kind="outbound">Туда</button><button class="calendar-tab-clear" type="button" aria-label="Очистить дату туда" hidden>×</button></div><div class="calendar-date-tab"><button type="button" data-date-kind="return">Обратно</button><button class="calendar-tab-clear" type="button" aria-label="Очистить дату обратно" hidden>×</button></div></div><button class="destination-icon calendar-close" type="button" aria-label="Закрыть"><img src="assets/special-offers/d5731.svg" alt=""></button></header>
+        <div class="calendar-weekdays" aria-hidden="true"><span>пн</span><span>вт</span><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span></div>
+        <div class="calendar-months"></div>
+        <footer class="calendar-footer"><p class="calendar-selection-summary" aria-live="polite"></p><div class="calendar-footer-actions"><button type="button" class="calendar-passengers" aria-label="1 взрослый"><img src="assets/special-offers/65d73.svg" alt=""><span class="calendar-passenger-count">1</span></button><button type="button" class="calendar-find">Найти</button></div></footer>
+      </div>
+    </dialog>
+    <nav class="results-nav" aria-label="Основная навигация"><button type="button" data-open-menu><img src="assets/special-offers/cf77a.svg" alt="">Меню</button><a class="active" href="special-offers.html"><img src="assets/special-offers/290df.svg" alt="">Поиск билетов</a><button type="button"><img src="assets/special-offers/9b620.svg" alt="">Чат-бот</button><button type="button"><img src="assets/special-offers/03941.svg" alt="">Личный кабинет</button></nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,153 @@
+@font-face{font-family:Golos;src:url('fonts/Golos-Text/golos-text_regular.ttf')}@font-face{font-family:Golos;src:url('fonts/Golos-Text/golos-text_medium.ttf');font-weight:500}@font-face{font-family:Leksa;src:url('fonts/LeksaSans-Bold.otf');font-weight:700}
+:root{font-family:Golos,sans-serif;color:#041839;background:#fff;font-synthesis:none}*{box-sizing:border-box}body{margin:0}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}.results-page{min-height:100dvh;background:#fff}.results-header{position:sticky;top:0;z-index:5;height:53px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #e1e3e7;background:#fff}.results-header img{width:232px;height:35px}.results-search{padding:12px 12px 8px;border-bottom:1px solid #e1e3e7}.results-route{height:32px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 8px;border-radius:6px;background:#f2f3f5;font-size:13px}.results-route span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.results-route img{width:20px;height:20px}.results-options{display:flex;gap:4px;margin-top:4px;overflow:auto;scrollbar-width:none}.results-options::-webkit-scrollbar,.results-dates-strip::-webkit-scrollbar,.results-filters::-webkit-scrollbar{display:none}.results-options button,.results-option{height:26px;flex:none;border:0;border-radius:6px;padding:4px 7px;background:#f2f3f5;font-size:11px;font-weight:500;white-space:nowrap}.results-option{display:flex;align-items:center;gap:3px;color:#10349e}.results-option img{width:16px;height:16px}.installment-banner{margin:12px 12px 0;min-height:48px;border-radius:8px;background:#f2f3f5;display:flex;align-items:center;gap:8px;padding:8px 12px}.installment-banner img{width:32px;height:32px;object-fit:contain}.installment-banner strong{display:block;font:700 12px/16px Leksa,sans-serif}.installment-banner small{display:block;color:#364661;font-size:10px;line-height:15px;margin-top:2px}.results-content{padding-bottom:80px}.results-heading{padding:24px 12px 8px}.results-heading>span{color:#364661;font-size:13px}.results-heading h1{display:flex;align-items:center;gap:4px;margin:4px 0 0;font:700 24px/29px Leksa,sans-serif;white-space:nowrap;overflow:hidden}.results-heading h1 span:last-child{overflow:hidden;text-overflow:ellipsis}.results-heading h1 img{width:20px;height:20px;flex:none}.results-dates-strip{display:flex;gap:8px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none}.results-date{position:relative;flex:none;width:104px;height:58px;padding:7px 8px;border:1px solid transparent;border-radius:6px;background:#f2f3f5;text-align:left}.results-date.is-active{background:#fff;border-color:#1d4cc4}.results-date span{display:block;font-size:11px;line-height:16px;color:#364661;white-space:nowrap}.results-date strong{display:block;margin-top:2px;font-size:13px;line-height:18px;font-weight:500;white-space:nowrap}.results-date em{position:absolute;right:5px;top:5px;display:grid;place-items:center;width:16px;height:16px;border-radius:50%;background:#ff5900;color:#fff;font-style:normal;font-size:10px}.results-filters{display:flex;gap:8px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}.results-filters button{height:28px;display:flex;align-items:center;gap:3px;flex:none;border:0;border-radius:6px;padding:4px 8px;background:#f2f3f5;font-size:11px;white-space:nowrap}.results-filters img{width:16px;height:16px}.results-filters button.is-active{background:#e7efff;color:#10349e}.flight-list{padding-top:28px}.flight-card{padding:0 12px 34px}.flight-card+.flight-card{padding-top:14px}.flight-badge{display:inline-block;margin-bottom:12px;border-radius:16px;padding:3px 9px;background:linear-gradient(110deg,#de3b3b,#ff6500,#ff8603);color:#fff;font-size:11px;font-weight:500}.flight-badge.fast{background:linear-gradient(110deg,#1242c9,#5546df)}.flight-times{display:flex;align-items:flex-start;gap:8px}.flight-time{min-width:50px}.flight-time:last-child{text-align:right}.flight-time strong{font:700 24px/29px Leksa,sans-serif}.flight-time small{display:block;color:#8c95a4;font-size:11px}.flight-time b{color:#d47808;font-size:13px}.flight-duration{flex:1;min-width:0;padding-top:14px;text-align:center;color:#8c95a4;font-size:11px}.flight-duration:before{content:'';display:block;height:1px;background:#e1e3e7;margin-bottom:8px}.flight-details{display:flex;align-items:center;gap:6px;margin-top:12px;color:#8c95a4;font-size:11px}.flight-details .airline-mark{width:16px;height:16px;border-radius:50%;background:#10349e;color:#fff;text-align:center;line-height:16px}.flight-details span:nth-child(2){flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.flight-details button{border:0;background:none;color:#10349e;font-size:11px}.fare-options{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:12px}.fare{min-height:53px;border-radius:5px;border-top:4px solid #adcfff;background:#f2f3f5;padding:7px 6px;font-size:12px;color:#364661}.fare.business{border-color:#1d4cc4}.fare strong{display:block;margin-top:4px;color:#041839;font-size:12px;font-weight:500}.fare em{float:right;border-radius:12px;background:#ff5900;color:#fff;padding:1px 4px;font-size:10px;font-style:normal}.results-nav{position:fixed;bottom:0;left:0;right:0;z-index:6;min-height:64px;border-radius:28px 28px 0 0;background:#fff;box-shadow:0 -2px 12px #04183912;display:flex;align-items:center;justify-content:space-around;padding:8px 6px}.results-nav button,.results-nav a{display:flex;align-items:center;flex-direction:column;gap:3px;border:0;background:none;color:#364661;font-size:10px;white-space:nowrap}.results-nav .active{color:#10349e}.results-nav img{width:24px;height:24px}@media(max-width:360px){.results-heading h1{font-size:21px}.results-nav button,.results-nav a{font-size:9px}}
+.flight-details .airline-mark{position:relative;display:inline-block;flex:none;width:24px;height:24px;border:0;border-radius:0;background:none;overflow:visible}
+.flight-details .airline-mark img{position:static;display:block;width:24px;height:24px;max-width:none}
+.results-route img{width:24px;height:24px}
+.results-option img{width:20px;height:20px}
+.results-options button,.results-option{height:32px}
+.results-filters button{height:32px}
+.results-filters img{width:20px;height:20px}
+.results-heading h1 img{width:24px;height:24px}
+
+
+.fare{display:block;width:100%;border:0;border-top:4px solid #adcfff;text-align:left;font-family:inherit;color:#364661;cursor:pointer;transition:background-color .18s ease}
+.fare.business{border-top-color:#1d4cc4}
+.fare:hover,.fare:focus-visible{background:#e4e8ee}
+.fare:focus-visible{outline:2px solid #8c95a4;outline-offset:2px}
+.fare.is-selected{background:#e4e8ee}
+
+
+.fare-modal{position:fixed;inset:auto 0 0;width:100%;max-width:none;height:min(700px,100dvh);max-height:none;margin:0;padding:0;border:0;border-radius:12px 12px 0 0;background:#fff;color:#041839;display:flex;flex-direction:column;overflow:hidden;transform:translateY(100%);transition:transform .24s ease}
+.fare-modal:not([open]){display:none}.fare-modal.is-open{transform:translateY(0)}.fare-modal::backdrop{background:#04183966}
+body:has(.fare-modal[open]){overflow:hidden}
+.fare-modal-header{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:16px;background:#fff;flex:none}
+.fare-modal-header h2{margin:0;font:700 20px/25px Leksa,sans-serif}.fare-modal-header p{margin:4px 0 0;color:#364661;font-size:15px;line-height:22px}
+.fare-modal-close{display:grid;place-items:center;flex:none;width:32px;height:32px;padding:6px;border:0;border-radius:6px;background:#f2f3f5}.fare-modal-close img{width:20px;height:20px}
+.fare-modal-scroll{overflow-y:auto;flex:1;padding-bottom:32px}.fare-modal-summary{padding:12px 16px 24px}.fare-modal-times{display:flex;align-items:flex-start;gap:8px}.fare-modal-times>div:first-child,.fare-modal-times>div:last-child{min-width:58px}.fare-modal-times>div:last-child{text-align:right}.fare-modal-times strong{display:block;font:700 24px/29px Leksa,sans-serif}.fare-modal-times small{display:block;color:#8c95a4;font-size:13px;line-height:18px}.fare-modal-duration{flex:1;min-width:0;padding-top:14px;color:#8c95a4;text-align:center;font-size:13px;white-space:nowrap}.fare-modal-duration:before{content:'';display:block;height:1px;background:#e1e3e7;margin-bottom:8px}.fare-modal-airline{display:flex;align-items:center;gap:8px;margin-top:12px;color:#8c95a4;font-size:13px}.fare-modal-airline img{flex:none;width:24px;height:24px}.fare-modal-airline span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fare-modal-airline button{flex:none;border:0;background:none;color:#10349e;font-size:13px}.fare-modal-flight-details{margin:12px 0 0;padding:10px;border-radius:6px;background:#f2f3f5;color:#364661;font-size:13px}
+.fare-modal-fares{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px 16px}.fare-modal-fare{min-height:64px;padding:10px 8px;border:0;border-top:6px solid #adcfff;border-radius:6px;background:#f2f3f5;color:#364661;text-align:left;font-size:15px}.fare-modal-fare:nth-child(2){border-top-color:#1d4cc4}.fare-modal-fare.is-active{border:1px solid #1d4cc4;padding-top:15px;background:#fff}.fare-modal-fare strong{display:block;margin-top:6px;color:#041839;font-size:15px;font-weight:500}.fare-modal-fare em,.fare-modal-discount{display:inline-grid;place-items:center;margin-left:3px;padding:0 5px;border-radius:12px;background:#ff5900;color:#fff;font-size:12px;font-style:normal}
+.fare-modal-tariffs{display:grid;gap:8px;padding:0 16px}.fare-modal-tariffs>h3{margin:4px 0 0;font:700 20px/25px Leksa,sans-serif}.fare-modal-tariff{border:1px solid #e1e3e7;border-radius:16px;padding:16px;overflow:hidden}.fare-modal-tariff.is-featured{border-color:#14823e}.fare-modal-tariff.is-chosen{box-shadow:inset 0 0 0 2px #10349e}.fare-modal-baggage{margin:-16px -16px 12px;padding:6px;background:#168842;color:#fff;text-align:center;font-size:12px}.fare-modal-tariff-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:17px}.fare-modal-expand{display:flex;align-items:center;gap:2px;border:0;background:none;color:#10349e;font-size:13px}.fare-modal-expand img{width:20px;height:20px}.fare-modal-features{margin-top:14px}.fare-modal-features[hidden],.fare-modal-flight-details[hidden]{display:none}.fare-modal-features>p{margin:4px 0;padding:7px 10px;border-radius:5px;background:#f2f3f5;color:#364661;font-size:13px}.fare-modal-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fare-modal-feature-grid p{margin:0 0 6px;padding:9px;border-radius:6px;background:#f2f3f5;font-size:13px}.fare-modal-feature-grid img{display:block;width:20px;height:20px;margin-bottom:5px}.fare-modal-feature-grid strong,.fare-modal-feature-grid small{display:block;margin-top:3px}.fare-modal-feature-grid small{color:#8c95a4}.fare-modal-price{margin:20px 0 10px;font-size:17px;font-weight:500}.fare-modal-choose{width:100%;min-height:36px;border:0;border-radius:6px;background:#10349e;color:#fff;font-size:13px;font-weight:500}
+.fare-modal-upgrades{display:grid;gap:8px;padding:8px 16px 0}.fare-modal-upgrade{position:relative;display:flex;align-items:end;min-height:304px;padding:16px;border-radius:16px;overflow:hidden;color:#fff}.fare-modal-upgrade>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.fare-modal-upgrade:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,#04183999)}.fare-modal-upgrade>div{position:relative;z-index:1;width:100%}.fare-modal-upgrade h3{margin:0;font:700 24px/29px Leksa,sans-serif}.fare-modal-upgrade ul{margin:8px 0 12px;padding-left:20px;font-size:13px}.fare-modal-upgrade button{width:100%;min-height:34px;border:0;border-radius:6px;background:#fff;color:#041839;font-size:13px}.fare-modal-rules{margin:24px 16px 0;color:#10349e;font-size:13px;line-height:18px}.fare-modal-rules span{color:#364661}
+@media(prefers-reduced-motion:reduce){.fare-modal{transition:none}}
+.fare-modal-tariff.is-featured{padding:0;border:0;border-radius:16px;background:linear-gradient(-83deg,#3bbc9a 4%,#339d5a 29%,#20953b 44%,#33ad50 73%,#25883e 97%);overflow:hidden}
+.fare-modal-tariff.is-featured .fare-modal-baggage{display:flex;align-items:center;justify-content:center;height:32px;margin:0;padding:0 16px;background:none;color:#fff;font-size:13px;font-weight:500}
+.fare-modal-tariff.is-featured .fare-modal-tariff-body{margin:0 2px 2px;padding:16px;border:0;border-radius:14px;background:#fff}
+.fare-modal-tariff.is-featured .fare-modal-price{margin-top:24px}
+
+
+.fare-modal-tariff.is-featured.is-chosen{box-shadow:none}
+
+
+
+
+
+:is(.fare-modal-basic-features,.fare-modal-optimum-features,.fare-modal-maximum-features){margin-top:24px}
+:is(.fare-modal-basic-features,.fare-modal-optimum-features,.fare-modal-maximum-features) .fare-modal-feature-grid{gap:8px}
+:is(.fare-modal-basic-features,.fare-modal-optimum-features,.fare-modal-maximum-features) .fare-modal-feature-tile{min-width:0;min-height:106px;padding:8px;border-radius:6px;background:#f2f3f5;color:#364661;font-size:13px;line-height:18px}
+.fare-modal-feature-icons{display:flex;align-items:center;justify-content:space-between;height:24px;margin-bottom:2px}
+.fare-modal-feature-icons img:first-child{width:24px;height:24px}.fare-modal-feature-icons img:last-child{width:20px;height:20px}
+.fare-modal-feature-tile span,.fare-modal-feature-tile strong,.fare-modal-feature-tile small{display:block}.fare-modal-feature-tile strong{margin-top:8px;color:#041839;font-size:15px;font-weight:500;line-height:22px}.fare-modal-feature-tile small{color:#364661;font-size:13px}.fare-modal-basic-features .fare-modal-feature-tile:last-child small{color:#cd6b00}
+.fare-modal-feature-rows{display:grid;gap:8px;margin-top:24px}.fare-modal-feature-rows>div{display:flex;align-items:center;gap:4px;min-height:36px;padding:8px;border-radius:6px;background:#f2f3f5;color:#041839;font-size:13px;line-height:18px}.fare-modal-feature-rows>div.is-unavailable{color:#8c95a4}.fare-modal-feature-rows img:first-child,.fare-modal-feature-rows img:last-child{flex:none;width:20px;height:20px}.fare-modal-feature-rows img:last-child{margin-left:auto}
+:is(.fare-modal-basic-features,.fare-modal-optimum-features,.fare-modal-maximum-features) + .fare-modal-price{margin-top:24px}
+
+
+
+.fare-modal-upgrades.is-hidden{display:none}
+.fare-modal.is-business .fare-modal-basic-features .fare-modal-feature-tile:last-child small{color:#364661}
+.fare-modal-tariff.is-plain-maximum .fare-modal-price{margin-top:24px}
+.fare-modal-tariff.is-incompatible{border:1px solid #e1e3e7;background:#fff;box-shadow:none}
+.fare-modal-tariff.is-incompatible .fare-modal-tariff-body{margin:0;padding:0;border:0;background:none}
+.fare-modal-incompatible-tag{display:inline-flex;align-items:center;min-height:24px;margin-top:12px;padding:2px 12px;border-radius:16px;background:#f2f7fc;color:#10349e;font-size:13px;font-weight:500;line-height:18px}
+.fare-modal-tariff.is-incompatible .fare-modal-price{margin:20px 0 0;font-weight:500}
+.fare-modal-incompatible-note{margin:12px 0 0;color:#364661;font-size:13px;line-height:18px}
+.fare-modal-tariff.is-incompatible .discount-tag{display:none}
+
+.results-content.has-chosen-outbound>.results-heading,.results-content.has-chosen-outbound>#results-date-strip,.results-content.has-chosen-outbound>.results-filters,.results-content.has-chosen-outbound>#flight-list{display:none}
+.chosen-outbound-screen{padding:24px 12px 80px}.chosen-outbound-intro,.return-results-heading>span{color:#364661;font-size:13px}.chosen-outbound-title,.return-results-heading h2{margin:4px 0 14px;font:700 24px/29px Leksa,sans-serif}
+.chosen-outbound-card{overflow:hidden;border:1px solid #1d4cc4;border-radius:12px}.chosen-outbound-top{padding:8px 10px;background:#10349e;color:#fff;font-size:12px}.chosen-outbound-body{padding:12px 10px}.chosen-outbound-body .fare-modal-times strong{font-size:24px}.chosen-outbound-body .fare-modal-airline{margin-top:12px}.chosen-flight-info{flex:none;color:#10349e;font-size:11px}.chosen-outbound-fare{display:flex;justify-content:space-between;gap:8px;margin-top:24px;font-size:13px}.chosen-outbound-fare span{color:#10349e}.chosen-outbound-price{margin-top:20px;font-size:15px;font-weight:500}.chosen-outbound-note{margin-top:4px;color:#8c95a4;font-size:11px}.chosen-change-flight{width:100%;height:34px;margin-top:14px;border:0;border-radius:6px;background:#f2f3f5;color:#10349e;font-size:12px;font-weight:500}.return-results-heading{margin-top:28px}.return-results-heading h2{margin-bottom:12px}.return-date-strip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.return-date-strip .results-date{width:108px}.return-flight-list{margin-top:20px}.return-flight-card{padding:12px 0 26px}.return-flight-card .fare-modal-airline{margin-top:12px}.return-flight-card .fare-options{margin-top:16px}.return-flight-card .fare{cursor:default}
+.chosen-outbound-screen{padding-right:16px;padding-left:16px}
+.chosen-outbound-title{margin:0 0 20px}
+.chosen-outbound-card{overflow:visible;border:0;border-radius:0}
+.chosen-outbound-top{position:relative;margin-bottom:-16px;padding:8px 16px 24px;border-radius:16px 16px 0 0;background:#10349e;color:#fff;font-size:15px;line-height:22px;font-weight:500}
+.chosen-outbound-body{position:relative;display:flex;flex-direction:column;padding:16px;border:1px solid #1d4cc4;border-radius:16px;background:#fff}
+.chosen-outbound-body .fare-modal-airline{margin-top:12px}
+.chosen-outbound-divider{height:1px;margin:20px 0;background:#e1e3e7}
+.chosen-outbound-fare{align-items:center;margin:0;font-size:15px;line-height:22px}
+.chosen-outbound-fare .chosen-tariff-toggle,.chosen-flight-info{display:inline-flex;align-items:center;gap:2px;border:0;background:none;color:#10349e;font-size:13px;font-weight:500;white-space:nowrap}
+.chosen-tariff-toggle img{width:20px;height:20px}
+.chosen-outbound-price{margin-top:16px;font-size:17px;line-height:26px;font-weight:500}
+.chosen-outbound-note{margin-top:0;color:#364661;font-size:13px;line-height:18px}
+.chosen-change-flight{height:32px;margin-top:12px;font-size:13px}
+.chosen-info-details,.chosen-tariff-details{margin-top:10px;padding:8px;border-radius:6px;background:#f2f3f5;color:#364661;font-size:12px;line-height:18px}
+.chosen-info-details[hidden],.chosen-tariff-details[hidden]{display:none}
+.installment-banner{min-height:64px;margin:12px 16px 0;padding:12px 16px;gap:12px;border-radius:12px}
+.installment-banner-icon{display:grid;place-items:center;flex:none;width:40px;height:40px}
+.installment-banner .installment-banner-icon img{width:26.6667px;height:26.6667px}
+.installment-banner-copy{min-width:0;display:flex;flex-direction:column;gap:2px}
+.installment-banner-copy strong{font:700 16px/20px Leksa,sans-serif}
+.installment-banner-copy small{margin:0;color:#364661;font:400 13px/18px Golos,sans-serif}
+.results-search{display:flex;flex-direction:column;gap:8px;padding:16px 16px 0;border:0}
+.results-route{height:40px;padding:8px 12px;font:400 15px/22px Golos,sans-serif}
+.results-options{gap:8px;margin:0}
+.results-options button,.results-option{height:32px;border-radius:6px;font:500 13px/18px Golos,sans-serif}
+.results-options button{padding:6px 12px 8px}
+.results-option{gap:4px;padding:6px}
+.results-option span{padding:0 4px 2px;white-space:nowrap}
+.chosen-outbound-screen.one-way .return-results-heading,.chosen-outbound-screen.one-way .return-date-strip,.chosen-outbound-screen.one-way .return-flight-list{display:none}
+.return-flight-card .fare{cursor:pointer}
+.chosen-inbound-section{margin-top:28px}
+.return-results-heading{scroll-margin-top:69px}
+.results-heading{padding:24px 12px 12px}
+.results-heading h1{display:block;margin:0;font:700 30px/36px Leksa,sans-serif;white-space:normal;overflow:visible}
+.results-heading-route{display:flex;align-items:center;gap:8px;margin-top:8px;color:#364661;font:400 22px/28px Golos,sans-serif}
+.results-heading-route img{width:20px;height:20px;flex:none}
+.results-heading-route span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.return-results-heading{padding:28px 0 22px;scroll-margin-top:69px}
+.return-results-heading h2{margin:0;font:700 30px/36px Leksa,sans-serif}
+.return-results-route{display:flex;align-items:center;gap:8px;margin-top:8px;color:#364661;font:400 22px/28px Golos,sans-serif}
+.return-results-route img{width:20px;height:20px;flex:none}
+.return-results-filters{margin:14px -12px 0}
+.chosen-outbound-screen.one-way .return-results-filters{display:none}
+.results-filters button.is-active{background:#f2f3f5;color:#041839}
+#results-date-strip{scroll-margin-top:69px}
+.return-date-strip .results-date:disabled{opacity:.45;cursor:default}
+em.discount-tag,.results-date em.discount-tag,.fare em.discount-tag{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:auto;min-width:20px;height:16px;margin-left:4px;padding:0 6px;border-radius:16px;background:linear-gradient(-81.5445deg,#de3b3b 4.7746%,#ff6516 22.415%,#ff5d00 36.921%,#ff5d00 43.058%,rgba(255,134,3,.8) 58.813%,rgba(255,134,3,.8) 78.848%,#ff6103 93.813%),#ff5900;color:#fff;font:500 11px/16px Golos,sans-serif;font-style:normal;white-space:nowrap;vertical-align:middle}
+.flight-badge:not(.fast){display:inline-flex;align-items:center;justify-content:center;min-height:16px;padding:0 6px;background:linear-gradient(-81.5445deg,#de3b3b 4.7746%,#ff6516 22.415%,#ff5d00 36.921%,#ff5d00 43.058%,rgba(255,134,3,.8) 58.813%,rgba(255,134,3,.8) 78.848%,#ff6103 93.813%),#ff5900;font:500 11px/16px Golos,sans-serif}
+.results-date{width:104px;height:58px;padding:7px 8px}
+.results-date span{font-size:13px;line-height:18px}
+.results-date strong{margin-top:2px;font-size:15px;line-height:22px;font-weight:500}
+.return-date-strip .results-date{width:104px}
+.results-header a{display:flex;align-items:center;justify-content:center}
+.results-header a img{display:block}
+.booking-extras{display:grid;gap:32px;margin-top:32px;padding:0 0 16px}
+.booking-flexible{display:flex;align-items:center;gap:4px;min-height:84px;padding:10px 16px;border-radius:8px;background:#f2fcf0}
+.booking-flexible-copy{flex:1;min-width:0;font-size:13px;line-height:18px}
+.booking-flexible-title{font-size:15px;line-height:22px;font-weight:500}
+.booking-flexible-title span{color:#04780c;font-size:13px;line-height:18px;white-space:nowrap}
+.booking-flexible p{margin:2px 0 4px}
+.booking-rules-link{padding:0;border:0;background:none;color:#10349e;font-size:13px;line-height:18px;font-weight:500}
+.booking-switch{position:relative;flex:none;width:40px;height:20px;cursor:pointer}
+.booking-switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.booking-switch span{display:block;width:40px;height:20px;border-radius:20px;background:#98a1b0;transition:background .2s}
+.booking-switch span:after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.booking-switch input:checked+span{background:#168842}
+.booking-switch input:checked+span:after{transform:translateX(20px)}
+.booking-switch input:focus-visible+span{outline:2px solid #10349e;outline-offset:2px}
+.booking-rule-list{display:grid;gap:12px}
+.booking-rule-cell{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;width:100%;padding:12px 16px;border:0;border-radius:8px;background:#f2f3f5;color:#041839;text-align:left;font-size:15px;line-height:22px;transition:background .18s}
+.booking-rule-cell:hover,.booking-rule-cell:focus-visible{background:#e4e8ee}
+.booking-rule-cell img{width:20px;height:20px;flex:none}
+.booking-rule-details{padding:0 16px 4px;color:#364661;font-size:13px;line-height:18px}
+.booking-rule-details[hidden]{display:none}
+.booking-bottom{position:sticky;bottom:64px;z-index:4;margin:16px -16px -80px;padding:12px 16px;background:#fff}
+.booking-bottom-info{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.booking-bottom-info strong{display:block;font-size:15px;line-height:22px;font-weight:500}
+.booking-bottom-info small{display:block;color:#364661;font-size:11px;line-height:16px}
+.booking-installment{display:flex;align-items:center;gap:4px;font-size:11px;line-height:16px}
+.booking-installment img{width:32px;height:32px}
+.booking-continue{width:100%;min-height:48px;padding:12px 16px;border:0;border-radius:8px;background:#10349e;color:#fff;font-size:15px;line-height:22px;font-weight:500}
+.booking-continue:hover,.booking-continue:focus-visible{background:#1d4cc4}
+.chosen-outbound-screen:has(.booking-bottom){padding-bottom:144px}
+html{background:#f2f3f5}
+.results-page{width:min(100%,430px);max-width:430px;margin:0 auto;box-shadow:0 2px 18px #04183912}
+.results-nav{width:min(100%,430px);max-width:430px;margin:0 auto}
+.fare-modal{width:min(100%,430px);max-width:430px;margin:0 auto}

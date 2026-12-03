@@ -1,0 +1,11 @@
+.flight-loading{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;background:#fff;color:#041839}
+.flight-loading{left:0;right:0;width:min(100%,430px);max-width:430px;margin:0 auto}
+.flight-loading[hidden]{display:none}
+.flight-loading-header{height:53px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #e1e3e7}
+.flight-loading-header img{width:232px;height:35px}
+.flight-loading-content{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:32px 24px 48px;text-align:center}
+.flight-loading-plane{width:64px;height:64px;animation:flight-loading-spin 1.2s linear infinite}
+.flight-loading-content h2{margin:0;font:700 24px/29px Leksa,sans-serif}
+.flight-loading-content p{margin:4px 0 0;color:#364661;font:17px/26px Golos,sans-serif}
+@keyframes flight-loading-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.flight-loading-plane{animation:none}}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Специальные предложения — Аэрофлот</title>
+  <link rel="stylesheet" href="special-offers.css">
+  <link rel="stylesheet" href="menu-modal.css">
+  <link rel="stylesheet" href="modal-layout.css">
+  <script src="special-offers.js" defer></script>
+  <script src="offer-prices.js" defer></script>
+  <link rel="stylesheet" href="flight-loading.css">
+  <script src="flight-loading.js" defer></script>
+  <script src="destination-modal.js" defer></script>
+  <script src="typography.js" defer></script>
+  <script src="menu-modal.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header"><a href="special-offers.html" aria-label="На главную"><img src="assets/special-offers/60cca.svg" alt="Аэрофлот" width="232" height="35"></a></header>
+
+    <main>
+      <section class="banner-carousel" aria-label="Баннеры специальных предложений" aria-roledescription="карусель">
+        <div class="banner-slide is-active" style="--banner-image:url('assets/special-offers/6c39f.png')" aria-hidden="false">
+          <div class="banner-copy"><h2>Такого Китая вы еще не видели</h2><p>Прямые перелеты из Москвы в Санья,<br>4 рейса в неделю с 15 ноября</p><button class="button button-on-dark" type="button">Купить билет</button></div>
+        </div>
+        <div class="banner-slide" style="--banner-image:url('assets/special-offers/67f18-optimized.jpg')" aria-hidden="true">
+          <div class="banner-copy"><h2>Полётный абонемент — время летать чаще</h2><p>Выбирайте направления и летайте<br>по фиксированной цене</p><button class="button button-on-dark" type="button">Купить билет</button></div>
+        </div>
+        <div class="banner-slide" style="--banner-image:url('assets/special-offers/c01d7.png')" aria-hidden="true">
+          <div class="banner-copy"><h2>На Мальдивы со скидкой</h2><p>Скидка 17% на перелёты с 15 декабря 2026 г.<br>по 20 февраля 2027 г.</p><button class="button button-on-dark" id="maldives-banner-buy" type="button">Купить билет</button></div>
+        </div>
+        <div class="carousel-controls"><div class="carousel-dots" aria-label="Выбрать баннер"><button type="button" class="is-active" aria-label="Баннер 1" aria-current="true"></button><button type="button" aria-label="Баннер 2"></button><button type="button" aria-label="Баннер 3"></button><span class="carousel-dot-indicator" aria-hidden="true"></span></div></div>
+      </section>
+
+      <div class="main-surface">
+        <section class="ticket-search" aria-label="Поиск билетов">
+          <div class="search-tabs" role="tablist" aria-label="Сервисы"><button class="is-active" type="button" role="tab" aria-selected="true" data-tab="tickets">Поиск<br>билетов</button><button type="button" role="tab" aria-selected="false" data-tab="checkin">Онлайн-<br>регистрация</button><button type="button" role="tab" aria-selected="false" data-tab="manage">Управление<br>бронированием</button></div>
+          <form class="search-form" id="search-form">
+            <div class="route-fields"><div class="route-field" data-filled="true"><label for="route-from"><span class="field-caption">Откуда</span><input id="route-from" name="from" value="Москва" aria-label="Откуда" autocomplete="off" required></label><button class="field-clear" type="button" aria-label="Очистить поле Откуда"><img src="assets/special-offers/38493.svg" alt=""></button></div><div class="route-field" data-filled="false"><label for="route-to"><span class="field-caption">Куда</span><input id="route-to" name="to" placeholder="Куда" aria-label="Куда" autocomplete="off" inputmode="none" readonly required></label><button class="field-clear" type="button" aria-label="Очистить поле Куда"><img src="assets/special-offers/38493.svg" alt=""></button></div><button class="swap-route" type="button" aria-label="Поменять местами города"><img src="assets/special-offers/53c46.svg" alt=""></button></div>
+            <button class="button button-primary search-submit" type="submit">Найти</button>
+          </form>
+          <div class="search-links"><button class="hotel-link" type="button"><img src="assets/special-offers/fb9e2.png" alt=""><span class="new-tag">Новинка</span><span>Отели и билеты —<br>вместе выгоднее</span></button><button class="complex-route" type="button"><img src="assets/special-offers/433fb.svg" alt=""><span>Сложный<br>маршрут</span></button></div>
+        </section>
+
+        <section class="offers-section" aria-labelledby="offers-title"><h1 id="offers-title">Специальные предложения</h1><div class="offer-list">
+          <article class="offer-card"><div class="offer-image"><img src="assets/special-offers/312e3.png" alt="Побережье и горы"><div class="offer-tags"><span>Туда-обратно</span><span>Акция до 14 сентября</span><span>Экономия 12%</span></div></div><div class="offer-body"><h2>Из Омска <img src="assets/special-offers/a755f.svg" alt="в"> Санкт-Петербург</h2><p>На перелеты с 22 сентября<br>по 21 ноября</p><button class="button button-primary" type="button">Купить от 46 419 ₽</button></div></article>
+          <article class="offer-card"><div class="offer-image"><img src="assets/special-offers/aae14.png" alt="Санкт-Петербург"><div class="offer-tags"><span>Туда-обратно</span><span>Акция до 14 сентября</span></div></div><div class="offer-body"><h2>Из Самары <img src="assets/special-offers/a755f.svg" alt="в"> Санкт-Петербург</h2><p>На перелеты с 14 сентября<br>по 21 ноября</p><button class="button button-primary" type="button">Купить от 62 746 ₽</button></div></article>
+          <article class="offer-card" id="maldives-offer"><div class="offer-image"><img src="assets/special-offers/c01d7.png" alt="Мальдивские острова"><div class="offer-tags"><span>Туда</span><span class="offer-deadline">До 20 февраля 2027 г.</span><span>Экономия 32%</span></div></div><div class="offer-body"><h2>Москва <img src="assets/special-offers/a755f.svg" alt="в"> Мале Мальдивы</h2><p>Акция с 15 декабря 2026 г.<br>по 20 февраля 2027 г.</p><button class="button button-primary" type="button">Купить от 18 200 ₽</button></div></article>
+        </div><a class="button all-offers" href="promotions.html">Перейти ко всем рейсам</a></section>
+
+        <section class="promo-list" aria-label="Другие предложения"><button class="promo-card" type="button"><img src="assets/special-offers/4a594-optimized.jpg" alt=""><span><strong>Тарифы<br>для пенсионеров</strong><small>Летайте по специальным тарифам</small></span></button><button class="promo-card" type="button"><img src="assets/special-offers/cc8c5-optimized.jpg" alt=""><span><strong>Тарифы<br>для молодежи</strong><small>Льготные тарифы для людей<br>от 18 до 23 лет</small></span></button><button class="promo-card promo-wallet" type="button"><img src="assets/special-offers/e775a.png" alt=""><span><strong>Все выгодные<br>предложения</strong></span></button></section>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация"><button type="button" data-open-menu><img src="assets/special-offers/cf77a.svg" alt=""><span>Меню</span></button><button type="button" class="is-active"><img src="assets/special-offers/290df.svg" alt=""><span>Поиск билетов</span></button><button type="button"><img src="assets/special-offers/9b620.svg" alt=""><span>Чат-бот</span></button><button type="button"><img src="assets/special-offers/03941.svg" alt=""><span>Личный кабинет</span></button></nav>
+    <dialog id="destination-modal" class="destination-modal" aria-label="Выбор направления">
+      <header class="destination-header"><button class="destination-icon" type="button" data-close-destination aria-label="Назад"><img src="assets/special-offers/e719a.svg" alt=""></button><label class="destination-search"><img src="assets/special-offers/2adde.svg" alt=""><input id="destination-query" type="search" placeholder="Куда" aria-label="Поиск направления" autocomplete="off"><button class="destination-search-clear" type="button" aria-label="Очистить поиск" hidden>×</button></label><button class="destination-icon" type="button" data-close-destination aria-label="Закрыть"><img src="assets/special-offers/d5731.svg" alt=""></button></header>
+      <div class="destination-content"><section class="destination-group"><h2>Вы искали</h2><button class="destination-option recent" type="button" data-city="Москва"><img src="assets/special-offers/67fcb.svg" alt=""><span>Москва</span><span class="destination-code">SVO</span></button><button class="destination-option recent" type="button" data-city="Казань"><img src="assets/special-offers/67fcb.svg" alt=""><span>Казань</span><span class="destination-code">KZN</span></button></section>
+        <section class="destination-group"><h2>Специальные предложения</h2><button class="destination-option destination-offer" type="button" data-city="Казань"><span><strong>В Казань на выходные</strong><small>Со скидкой</small></span></button><button class="destination-option destination-offer" type="button" data-city="Мале Мальдивы"><span><strong>Мале Мальдивы</strong><small>Прямые перелеты из регионов</small></span></button></section>
+        <section class="destination-group"><h2>Популярные направления</h2><button class="destination-option" type="button" data-city="Мале Мальдивы"><span>Мале Мальдивы</span><span class="destination-code">MLE</span></button><button class="destination-option" type="button" data-city="Шанхай"><span>Шанхай</span><span class="destination-code">SHA</span></button></section>
+      </div>
+      <div class="destination-results" hidden><h2>Город</h2><div class="destination-results-list"></div></div>
+      <div class="calendar-view" hidden>
+        <header class="calendar-header"><button class="destination-icon calendar-back" type="button" aria-label="Назад к выбору города"><img src="assets/special-offers/e719a.svg" alt=""></button><div class="calendar-date-tabs"><div class="calendar-date-tab"><button class="is-active" type="button" data-date-kind="outbound">Туда</button><button class="calendar-tab-clear" type="button" aria-label="Очистить дату туда" hidden>×</button></div><div class="calendar-date-tab"><button type="button" data-date-kind="return">Обратно</button><button class="calendar-tab-clear" type="button" aria-label="Очистить дату обратно" hidden>×</button></div></div><button class="destination-icon" type="button" data-close-destination aria-label="Закрыть"><img src="assets/special-offers/d5731.svg" alt=""></button></header>
+        <div class="calendar-weekdays" aria-hidden="true"><span>пн</span><span>вт</span><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span></div>
+        <div class="calendar-months"></div>
+        <footer class="calendar-footer"><p class="calendar-selection-summary" aria-live="polite" hidden></p><div class="calendar-footer-actions"><button type="button" class="calendar-passengers" aria-label="1 взрослый"><img src="assets/special-offers/65d73.svg" alt=""><span class="calendar-passenger-label">1 взрослый</span><span class="calendar-passenger-count" hidden>1</span></button><button type="button" class="calendar-find" hidden>Найти</button></div></footer>
+      </div>
+    </dialog>
+  </div>
+</body>
+</html>

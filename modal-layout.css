@@ -1,0 +1,9 @@
+:is(.destination-modal,.site-menu-modal,.promotion-modal,.fare-modal,.results-calendar-modal){
+  position:fixed;
+  inset:24px 0 0;
+  width:min(100%,430px);
+  max-width:430px;
+  height:calc(100dvh - 24px);
+  max-height:none;
+  margin:0 auto;
+}
